@@ -1,0 +1,13 @@
+{
+  "source": "https://gis-public.sandiegocounty.gov/arcgis/rest/services/cosd_warehouse/parcels_all_for_public_use/MapServer/0",
+  "bounds": [
+    -117.27257099965843,
+    32.93740699999363,
+    -117.25548900003334,
+    32.98043599978379
+  ],
+  "selection": "envelope intersects; includes land outside boundary",
+  "count": 9971,
+  "object_id_field": "OBJECTID",
+  "scottsdale_note": null
+}
